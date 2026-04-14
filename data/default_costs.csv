@@ -1,0 +1,6 @@
+Size,Training Runs,Served Models,Batch Inference,Interactive Notebooks
+S,4,5,4,8
+M,16,10,16,32
+L,64,20,64,64
+Deep Learning,112,112,112,112
+LLM,628,628,538,538
